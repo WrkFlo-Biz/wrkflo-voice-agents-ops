@@ -1,17 +1,20 @@
 # Residual Issues Matrix
 
-Updated: 2026-03-03
+Updated: 2026-05-28
 
-## Current Snapshot (2026-04-09)
+## Current Snapshot (2026-05-28)
 
 Confirmed current blockers:
-- RI-105: live-notes finalize can still miss `workspace_live_demo_finalize` in Eden/Ellie simulation runs.
-- RI-108: monitoring remains disabled for both agents.
+- RI-108: monitoring remains disabled for both agents — enterprise tier required, blocked on subscription upgrade.
 - RI-110: no MCP servers are attached, if MCP support is required by design.
 - RI-118: Twilio trial verified-number limits still block some handoff attempts.
 
+Patched (needs simulation retest):
+- RI-105: end_call description in Eden (both workflow nodes) and Ellie (top-level) updated 2026-05-28 — "if notes are active" conditional removed, finalize now unconditionally required before end_call. Verify with simulation run.
+
 Fixed or superseded by later evidence:
 - RI-103 booking trigger, RI-104 Ellie search, RI-106 end-call, RI-111/112/115/116/117.
+- RI-107 legacy tools: API appears to reflect tool_ids as `tools` in GET responses; PATCH with `tools: []` does not clear them (read-only artifact). Blocked on API behavior — not actionable without ElevenLabs support.
 
 | Issue ID | Symptom | Status | Evidence | Root Cause Category | Severity | Confidence | Next Action | Owner |
 |---|---|---|---|---|---|---|---|---|
