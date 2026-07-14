@@ -2,6 +2,10 @@
 
 Operational docs, audit artifacts, and Eden gateway source for Wrk.Flo ElevenLabs voice agents.
 
+## Coding Session Contract
+
+For non-trivial coding, auth, deployment, runtime, agent-workflow, provider, or CLI-terminal setup tasks, read `/Users/mosestut/projects/AGENTS.md` and the platform-local `CODING_SESSION_AGENT_LOOP.md` (`/Users/mosestut/.codex/context/CODING_SESSION_AGENT_LOOP.md`, `/Users/mosestut/.claude/context/CODING_SESSION_AGENT_LOOP.md`, or `/Users/mosestut/.hermes/context/CODING_SESSION_AGENT_LOOP.md`) before editing. Use it for validation contracts, persistent state, trace logs, independent evaluation, and real behavior proof.
+
 ## Agents
 - Eden: website widget agent (ElevenLabs conversational AI)
 - Eden v2: second website widget agent
