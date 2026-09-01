@@ -1,8 +1,0 @@
-[
-  {
-    "at": "2026-08-26T19:02:30Z",
-    "failure": "The first independent evaluator rejected mission completion.",
-    "lesson": "Provider test summaries are insufficient for auditability when they omit response text, tool arguments, and evaluator rationale. Preserve bounded redacted invocation details and qualify single-agent model rankings as canary evidence until representative configurations are tested.",
-    "corrective_action": "Capture sanitized invocation details, run prompt-only comparison tests on representative production configurations, use model-mix-adjusted run-rate projections, and correct the rollback assertion to match the evidence actually preserved."
-  }
-]
