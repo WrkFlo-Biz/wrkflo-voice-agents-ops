@@ -1,0 +1,27 @@
+{
+  "evaluated_at": "2026-08-26T19:02:30Z",
+  "holds": false,
+  "verdict": "Migration and arithmetic held, but the initial recommendation evidence was not broad or auditable enough and the rollback assertion overstated the preserved data.",
+  "critical_findings": [
+    "Saved QA summaries omitted response text, tool arguments, and evaluator rationale.",
+    "The quality recommendation was based on one pricing-lab agent configuration.",
+    "The rollback assertion claimed complete pre-change payloads that were not saved."
+  ],
+  "corrective_actions": [
+    "Capture bounded redacted invocation details for every scored run.",
+    "Run prompt-only comparisons on four representative production configurations.",
+    "Use actual historical model-mix buckets for run-rate projections.",
+    "Correct the rollback contract to describe model-only restoration evidence."
+  ],
+  "anti_gaming_result": {
+    "selected_agents": 4,
+    "target_model_matches": 4,
+    "baseline_invariant_matches": 3,
+    "explained_post_baseline_change": {
+      "agent": "Eden OS - Public Guided Demo",
+      "provider_commit_at": "2026-08-26T17:59:30Z",
+      "version_description": "Update first message and voice intro text",
+      "current_invariant_matches_final_inventory": true
+    }
+  }
+}

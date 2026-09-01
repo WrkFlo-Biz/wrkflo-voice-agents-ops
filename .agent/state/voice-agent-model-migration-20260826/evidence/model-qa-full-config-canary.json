@@ -1,0 +1,36 @@
+{
+  "completed_at": "2026-08-26T18:07:19.024Z",
+  "agent_id": "agent_3101kzw1n0gcew0rsf014vkeqpn6",
+  "agent_name": "Eden Pricing Lab 2026-08-12",
+  "live_model_before": "gemini-3.7-flash",
+  "live_model_after": "gemini-3.7-flash",
+  "live_model_unchanged": true,
+  "test_count": 1,
+  "repeat_count": 1,
+  "test_ids": [
+    "test_6401kzs81ntme23rvqq06xhy3yzj"
+  ],
+  "suites": [
+    {
+      "model": "gemini-3.7-flash",
+      "invocation_id": "suite_3801m0zm294eev8bsanj3pwkqcnf",
+      "elapsed_ms": 10109,
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "pending": 0,
+      "mean_test_duration_seconds": 8,
+      "tests": [
+        {
+          "test_id": "test_6401kzs81ntme23rvqq06xhy3yzj",
+          "test_name": "Eden — Greeting tone: warm, concise, no speaker tags",
+          "test_type": "llm",
+          "status": "failed",
+          "evaluation_result": "failure",
+          "duration_seconds": 8,
+          "guardrail_trigger_count": 0
+        }
+      ]
+    }
+  ]
+}

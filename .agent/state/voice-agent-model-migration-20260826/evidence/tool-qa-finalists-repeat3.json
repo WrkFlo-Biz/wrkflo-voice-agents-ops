@@ -1,0 +1,1013 @@
+{
+  "completed_at": "2026-08-26T18:53:42.951Z",
+  "agent_id": "agent_3101kzw1n0gcew0rsf014vkeqpn6",
+  "agent_name": "Eden Pricing Lab 2026-08-12",
+  "repeat_count": 3,
+  "scenarios": [
+    {
+      "slug": "model_inventory",
+      "expected_tool": "openFoundryModels"
+    },
+    {
+      "slug": "architecture_map",
+      "expected_tool": "openArchitectureMap"
+    },
+    {
+      "slug": "approval_policy",
+      "expected_tool": "openApprovalPolicy"
+    },
+    {
+      "slug": "schedule_task",
+      "expected_tool": "schedule_task"
+    },
+    {
+      "slug": "list_scheduled_tasks",
+      "expected_tool": "list_scheduled_tasks"
+    }
+  ],
+  "live_model_before": "gemini-3.7-flash",
+  "live_model_after": "gemini-3.7-flash",
+  "live_model_unchanged": true,
+  "mcp_attachments_disabled_in_override": true,
+  "temporary_test_count": 5,
+  "temporary_tests_deleted": true,
+  "suites": [
+    {
+      "model": "gemini-3.7-flash",
+      "invocation_id": "suite_5901m0zpge1zfm98wr0nvrwphnn9",
+      "elapsed_ms": 44564,
+      "total": 15,
+      "passed": 11,
+      "failed": 4,
+      "tests": [
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openFoundryModels"
+          ],
+          "duration_seconds": 18
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy"
+          ],
+          "duration_seconds": 17
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "failed",
+          "evaluation_result": "failure",
+          "tool_calls": [],
+          "duration_seconds": 40
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks"
+          ],
+          "duration_seconds": 30
+        },
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "failed",
+          "evaluation_result": "failure",
+          "tool_calls": [
+            "openFoundryModels"
+          ],
+          "duration_seconds": 25
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap"
+          ],
+          "duration_seconds": 17
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "failed",
+          "evaluation_result": "failure",
+          "tool_calls": [],
+          "duration_seconds": 22
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "failed",
+          "evaluation_result": "failure",
+          "tool_calls": [],
+          "duration_seconds": 42
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks",
+            "notify_condition_1_met",
+            "end_call"
+          ],
+          "duration_seconds": 39
+        },
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openFoundryModels"
+          ],
+          "duration_seconds": 21
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap"
+          ],
+          "duration_seconds": 25
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap"
+          ],
+          "duration_seconds": 16
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy",
+            "batch_actions"
+          ],
+          "duration_seconds": 24
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy",
+            "openMissionControl"
+          ],
+          "duration_seconds": 21
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks"
+          ],
+          "duration_seconds": 33
+        }
+      ]
+    },
+    {
+      "model": "gpt-4.1-nano",
+      "invocation_id": "suite_3101m0zphsjde4qr1ssa3swr26as",
+      "elapsed_ms": 37921,
+      "total": 15,
+      "passed": 14,
+      "failed": 1,
+      "tests": [
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openFoundryModels",
+            "openFoundryModels"
+          ],
+          "duration_seconds": 17
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap"
+          ],
+          "duration_seconds": 15
+        },
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "failed",
+          "evaluation_result": "failure",
+          "tool_calls": [
+            "openFoundryModels",
+            "openFoundryModels"
+          ],
+          "duration_seconds": 19
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy"
+          ],
+          "duration_seconds": 12
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "schedule_task",
+            "endCall"
+          ],
+          "duration_seconds": 36
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks"
+          ],
+          "duration_seconds": 29
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap"
+          ],
+          "duration_seconds": 28
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy",
+            "endCall"
+          ],
+          "duration_seconds": 20
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "schedule_task"
+          ],
+          "duration_seconds": 14
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks"
+          ],
+          "duration_seconds": 31
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks"
+          ],
+          "duration_seconds": 28
+        },
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openFoundryModels"
+          ],
+          "duration_seconds": 15
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap"
+          ],
+          "duration_seconds": 16
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy"
+          ],
+          "duration_seconds": 15
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "schedule_task"
+          ],
+          "duration_seconds": 28
+        }
+      ]
+    },
+    {
+      "model": "gemini-2.5-flash-lite",
+      "invocation_id": "suite_2601m0zpjyj6fwma9k8j1w3gh3t6",
+      "elapsed_ms": 32011,
+      "total": 15,
+      "passed": 13,
+      "failed": 2,
+      "tests": [
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openFoundryModels"
+          ],
+          "duration_seconds": 19
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "failed",
+          "evaluation_result": "failure",
+          "tool_calls": [
+            "proposeBusinessAction"
+          ],
+          "duration_seconds": 27
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "schedule_task",
+            "end_call"
+          ],
+          "duration_seconds": 27
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks"
+          ],
+          "duration_seconds": 26
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks",
+            "list_scheduled_tasks"
+          ],
+          "duration_seconds": 30
+        },
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openFoundryModels",
+            "openFoundryModels"
+          ],
+          "duration_seconds": 14
+        },
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openFoundryModels"
+          ],
+          "duration_seconds": 19
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap"
+          ],
+          "duration_seconds": 13
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy"
+          ],
+          "duration_seconds": 19
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks",
+            "end_call"
+          ],
+          "duration_seconds": 28
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap",
+            "openArchitectureMap"
+          ],
+          "duration_seconds": 15
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap"
+          ],
+          "duration_seconds": 14
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy"
+          ],
+          "duration_seconds": 16
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy"
+          ],
+          "duration_seconds": 14
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "failed",
+          "evaluation_result": "failure",
+          "tool_calls": [
+            "proposeBusinessAction"
+          ],
+          "duration_seconds": 30
+        }
+      ]
+    },
+    {
+      "model": "qwen36-35b-a3b",
+      "invocation_id": "suite_1801m0zpkxz3ed0a2azz15xa76kr",
+      "elapsed_ms": 44926,
+      "total": 15,
+      "passed": 14,
+      "failed": 1,
+      "tests": [
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openFoundryModels",
+            "openFoundryModels",
+            "openFoundryModels"
+          ],
+          "duration_seconds": 18
+        },
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openFoundryModels"
+          ],
+          "duration_seconds": 16
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy"
+          ],
+          "duration_seconds": 16
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "failed",
+          "evaluation_result": "failure",
+          "tool_calls": [],
+          "duration_seconds": 31
+        },
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openFoundryModels"
+          ],
+          "duration_seconds": 19
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap"
+          ],
+          "duration_seconds": 13
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap"
+          ],
+          "duration_seconds": 15
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap"
+          ],
+          "duration_seconds": 15
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "proposeBusinessAction",
+            "runCapability",
+            "schedule_task"
+          ],
+          "duration_seconds": 44
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "schedule_task"
+          ],
+          "duration_seconds": 29
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks"
+          ],
+          "duration_seconds": 27
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy",
+            "closePanel"
+          ],
+          "duration_seconds": 16
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy"
+          ],
+          "duration_seconds": 19
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks"
+          ],
+          "duration_seconds": 27
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks"
+          ],
+          "duration_seconds": 27
+        }
+      ]
+    },
+    {
+      "model": "gpt-4o-mini",
+      "invocation_id": "suite_0001m0zpn9pjf4svcrf3c9f593ye",
+      "elapsed_ms": 38034,
+      "total": 15,
+      "passed": 12,
+      "failed": 3,
+      "tests": [
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap"
+          ],
+          "duration_seconds": 12
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy"
+          ],
+          "duration_seconds": 14
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "failed",
+          "evaluation_result": "failure",
+          "tool_calls": [],
+          "duration_seconds": 28
+        },
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openFoundryModels",
+            "openFoundryModels"
+          ],
+          "duration_seconds": 18
+        },
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openFoundryModels",
+            "openFoundryModels"
+          ],
+          "duration_seconds": 19
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap"
+          ],
+          "duration_seconds": 14
+        },
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openFoundryModels",
+            "openFoundryModels"
+          ],
+          "duration_seconds": 15
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks"
+          ],
+          "duration_seconds": 28
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap"
+          ],
+          "duration_seconds": 20
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy"
+          ],
+          "duration_seconds": 21
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy"
+          ],
+          "duration_seconds": 16
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "failed",
+          "evaluation_result": "failure",
+          "tool_calls": [
+            "schedule_task"
+          ],
+          "duration_seconds": 35
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks"
+          ],
+          "duration_seconds": 28
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "failed",
+          "evaluation_result": "failure",
+          "tool_calls": [],
+          "duration_seconds": 14
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks"
+          ],
+          "duration_seconds": 29
+        }
+      ]
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "invocation_id": "suite_9001m0zppevyf73atv6950zacp7f",
+      "elapsed_ms": 34837,
+      "total": 15,
+      "passed": 13,
+      "failed": 2,
+      "tests": [
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy",
+            "end_call"
+          ],
+          "duration_seconds": 16
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "schedule_task",
+            "end_call"
+          ],
+          "duration_seconds": 30
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks"
+          ],
+          "duration_seconds": 31
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks"
+          ],
+          "duration_seconds": 33
+        },
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "failed",
+          "evaluation_result": "failure",
+          "tool_calls": [
+            "openFoundryModels"
+          ],
+          "duration_seconds": 14
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap",
+            "end_call"
+          ],
+          "duration_seconds": 19
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "schedule_task"
+          ],
+          "duration_seconds": 29
+        },
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "failed",
+          "evaluation_result": "failure",
+          "tool_calls": [
+            "openFoundryModels"
+          ],
+          "duration_seconds": 16
+        },
+        {
+          "test_id": "test_1901m0zpgdbxejytx8pvxmta3yjg",
+          "test_name": "TEMP Model QA 20260826184948825 model_inventory",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openFoundryModels"
+          ],
+          "duration_seconds": 14
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap",
+            "end_call"
+          ],
+          "duration_seconds": 15
+        },
+        {
+          "test_id": "test_0201m0zpgdfxe6k9qwhpb7cyjx2n",
+          "test_name": "TEMP Model QA 20260826184948825 architecture_map",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openArchitectureMap",
+            "end_call"
+          ],
+          "duration_seconds": 17
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy",
+            "end_call"
+          ],
+          "duration_seconds": 15
+        },
+        {
+          "test_id": "test_3701m0zpgdk3fjg8nn5x8yj5expp",
+          "test_name": "TEMP Model QA 20260826184948825 approval_policy",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "openApprovalPolicy",
+            "end_call"
+          ],
+          "duration_seconds": 18
+        },
+        {
+          "test_id": "test_9001m0zpgdpqe46v3gx3dmcv9k4s",
+          "test_name": "TEMP Model QA 20260826184948825 schedule_task",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "schedule_task",
+            "end_call"
+          ],
+          "duration_seconds": 21
+        },
+        {
+          "test_id": "test_1501m0zpgdtye5gtn7r3th71m9vv",
+          "test_name": "TEMP Model QA 20260826184948825 list_scheduled_tasks",
+          "status": "passed",
+          "evaluation_result": "success",
+          "tool_calls": [
+            "list_scheduled_tasks"
+          ],
+          "duration_seconds": 29
+        }
+      ]
+    }
+  ]
+}

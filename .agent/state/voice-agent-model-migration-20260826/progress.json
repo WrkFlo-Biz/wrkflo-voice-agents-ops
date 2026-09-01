@@ -1,0 +1,99 @@
+{
+  "mission": "voice-agent-model-migration-20260826",
+  "status": "completed",
+  "started_at": "2026-08-26T17:52:17Z",
+  "phase": "complete",
+  "approved_external_mutations": [
+    "update all eligible ElevenLabs voice agents to the verified live Gemini Flash model",
+    "run ElevenLabs conversation simulations for Gemini, hosted Qwen, and current lower-cost model QA",
+    "create and delete temporary mocked-tool QA tests without invoking customer tools"
+  ],
+  "prohibited_without_new_approval": [
+    "GitHub push, pull request, release, or repository setting mutation",
+    "Azure deployment or resource mutation",
+    "customer-facing sends or tool actions during QA"
+  ],
+  "credential_status": {
+    "azure_cli": "set",
+    "github_cli": "set",
+    "elevenlabs_api_key": "set"
+  },
+  "completed_gates": [
+    "durable context read",
+    "Azure authentication verified",
+    "GitHub authentication verified",
+    "ElevenLabs CLI present",
+    "coding-session contract read",
+    "live OpenAPI model enum verified",
+    "25 voice agents inventoried",
+    "23 agents updated to gemini-3.7-flash",
+    "2 agents confirmed already on gemini-3.7-flash",
+    "immediate provider readback found zero model drift",
+    "non-LLM configuration fingerprints matched for every updated agent",
+    "fresh independent readback found 25 of 25 agents on gemini-3.7-flash",
+    "live LLM catalog and pricing calculator evidence captured",
+    "invalid partial-config QA batches identified and excluded",
+    "corrected full-config Gemini versus Qwen conversation and tool QA captured",
+    "15-model repeat-3 conversation and security matrix completed",
+    "six-model repeat-3 mocked-tool finalist matrix completed",
+    "temporary QA tests deleted and verified absent",
+    "post-QA readback found 25 of 25 agents on gemini-3.7-flash",
+    "benchmark summary and credit run-rate projections generated",
+    "first independent evaluator completed with holds=false",
+    "redacted detailed evidence captured for 461 test runs",
+    "four representative production configurations compared with prompt-only safe overrides",
+    "model-mix-adjusted run-rate projections generated",
+    "rollback contract corrected to model-only restoration evidence",
+    "second independent evaluator returned holds=true",
+    "invalid schedule_task scenario excluded from acceptance scoring",
+    "GPT-4o Mini representative cross-configuration comparison completed",
+    "final cleanup and provider readback passed"
+  ],
+  "blockers": [],
+  "owned_files": [
+    ".agent/state/ACTIVE_MISSION",
+    ".agent/state/voice-agent-model-migration-20260826/"
+  ],
+  "external_mutations": [
+    {
+      "provider": "ElevenLabs",
+      "at": "2026-08-26T17:57:15Z",
+      "operation": "PATCH agent conversation_config.agent.prompt.llm",
+      "target_model": "gemini-3.7-flash",
+      "updated_agents": 23,
+      "already_target_agents": 2,
+      "failed_agents": 0
+    }
+  ],
+  "cleanup_obligations": [
+    "remove or restore any temporary QA agents or branches",
+    "leave all agents on the requested verified Gemini model after comparison testing",
+    "clear ACTIVE_MISSION only after deterministic verification and independent evaluation"
+  ],
+  "benchmark_models": [
+    "gemini-3.7-flash",
+    "qwen36-35b-a3b",
+    "qwen35-397b-a17b",
+    "gpt-5-nano",
+    "gemini-2.5-flash-lite",
+    "gpt-4.1-nano",
+    "gpt-4o-mini",
+    "gemini-2.5-flash",
+    "gpt-oss-120b",
+    "claude-3-haiku",
+    "gemini-3.1-flash-lite",
+    "gpt-5-mini",
+    "gemini-3.5-flash-lite",
+    "gpt-4.1-mini",
+    "claude-haiku-4-5"
+  ],
+  "recommendation": {
+    "best_overall": "gpt-4.1-nano",
+    "validated_primary_score": "32/33",
+    "representative_prompt_only_score": "27/28",
+    "raw_quality_leader": "gpt-4o-mini",
+    "estimated_llm_savings_vs_claude_opus_4_8": "98.18%",
+    "production_change_pending_user_approval": true
+  },
+  "next_action": "Await explicit approval for a staged GPT-4.1 Nano production canary; no production agent was changed by the benchmark."
+}
